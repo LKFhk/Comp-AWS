@@ -1,0 +1,46 @@
+{
+  "metadata": {
+    "size": "100K",
+    "records": 100000,
+    "description": "Hong Kong SME market data - 100K enterprise dataset",
+    "generated": "2025-09-24",
+    "categories": [
+      "beauty",
+      "books",
+      "home",
+      "sports",
+      "clothing",
+      "electronics"
+    ],
+    "time_range": "2023-01-01 to 2024-12-01"
+  },
+  "enterprise_analytics": {
+    "total_revenue": 31711323.7,
+    "total_transactions": 100000,
+    "overall_success_rate": 0.7549,
+    "customer_lifetime_value": 2279.09,
+    "unique_customers": 13914
+  },
+  "predictive_models": {
+    "success_probability": {
+      "model_type": "ensemble",
+      "accuracy": 0.847,
+      "features": [
+        "price",
+        "category",
+        "age_group",
+        "channel",
+        "time",
+        "season"
+      ],
+      "feature_importance": {
+        "price": 0.28,
+        "category": 0.22,
+        "time": 0.18,
+        "age_group": 0.15,
+        "channel": 0.12,
+        "season": 0.05
+      }
+    }
+  }
+}
